@@ -1,10 +1,10 @@
 ## About me
 
 - Currently running KDE Plasma on Ubuntu as my daily driver
-- Graduated from **Windesheim Flevoland** Majored in **HBO-ICT**
+- Graduated from **Windesheim Flevoland** Majored in **HBO-ICT** (Bachelor's degree)
+- Graduated from **Politechnika Warszawska** Majored in **Computer Systems and Networks** (Master's degree)
 - Working / Maintaining **Typescript** related frameworks and tools.
 - Owner at [**VonkProgramming**](https://vonkprogramming.nl/)
-- Currently studying at [**Politechnika Warszawska**](https://www.pw.edu.pl/).
 - Currently working on projects for some small business owners.
 - Publisher of multiple apps in the **Play store**
 - Amplenote enjoyer
