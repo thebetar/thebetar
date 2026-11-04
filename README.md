@@ -1,6 +1,7 @@
 ## About me
 
-- Currently running KDE Plasma on Ubuntu as my daily driver
+- Currently running Ubuntu and MacOS as my daily driver
+- Currently employed at Lab Digital
 - Graduated from **Windesheim Flevoland** Majored in **HBO-ICT** (Bachelor's degree)
 - Graduated from **Politechnika Warszawska** Majored in **Computer Systems and Networks** (Master's degree)
 - Working / Maintaining **Typescript** related frameworks and tools.
@@ -28,20 +29,7 @@ This installs base dependencies (tmux, zsh, vim, curl, git), copies over dotfile
 
 - `install.sh` — Main setup script for a fresh machine
 - `dotfiles/` — Configuration files for vim, zsh, and tmux
-- `plasma-script.js` — KDE Plasma panel layout script (sets up top bar and side bar per screen)
-- `apply-plasma-layout.sh` — Shell wrapper that applies the Plasma layout via `qdbus`
-
-### KDE Plasma layout
-
-To manually apply the custom panel layout:
-
-```bash
-chmod +x apply-plasma-layout.sh
-./apply-plasma-layout.sh
-```
-
-This clears existing panels and creates a top bar (clock, system tray) and a left side bar (icon tasks, system monitors, app launcher) on each screen.
-
+- 
 [![Thebetar's Stack Overflow Reputation](https://img.shields.io/stackexchange/stackoverflow/r/10104786?color=orange&label=reputation&logo=stackoverflow&style=for-the-badge)](https://stackoverflow.com/users/10104786 "Thebetar's Stack Overflow Reputation")
 
 ## Contact
