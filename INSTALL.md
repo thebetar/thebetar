@@ -1,6 +1,6 @@
 # Default machine installation
 
-In this project also the tools that I use can be found. The tools I use on my normal machine are:
+## Server (`install.sh`)
 
 -   tmux
 -   vim
@@ -8,4 +8,13 @@ In this project also the tools that I use can be found. The tools I use on my no
 -   zsh
 -   oh-my-zsh
 
-I have also created some custom scripts I use which can be found in `/dotfiles/usr/local`
+## Desktop (`install-desktop.sh`)
+
+Everything from the server setup, plus:
+
+-   herdr
+-   Claude Code
+-   LazyVim (on the latest Neovim release)
+-   lazygit
+-   nvm + NodeJS LTS
+-   Desktop zsh config (`dotfiles/desktop/.zshrc`)

@@ -19,17 +19,32 @@ This repository contains my personal dotfiles and machine setup scripts.
 ### Quick start
 
 ```bash
-chmod +x install.sh
+chmod +x install.sh install-desktop.sh
+
+# Server: base tools only
 ./install.sh
+
+# Desktop: base tools + my dev setup
+./install-desktop.sh
 ```
 
-This installs base dependencies (tmux, zsh, vim, curl, git), copies over dotfile configs, and sets up oh-my-zsh.
+Run the scripts as your normal user (not with `sudo`); they call `sudo` themselves where needed.
+
+- **Server** (`install.sh`) installs base dependencies (tmux, zsh, vim, curl, git), copies over the dotfile configs and sets up oh-my-zsh.
+- **Desktop** (`install-desktop.sh`) runs the server setup and then adds my daily dev setup:
+  - [herdr](https://herdr.dev) as the terminal workspace / agent multiplexer (with a lazygit popup on `prefix+shift+d`)
+  - [Claude Code](https://claude.com/claude-code)
+  - [LazyVim](https://www.lazyvim.org) (installs the latest Neovim release as its runtime, plus ripgrep, fd and a C compiler)
+  - [lazygit](https://github.com/jesseduffield/lazygit)
+  - My desktop zsh config (oh-my-zsh, agnoster, autosuggestions, syntax highlighting, nvm, pyenv, bun)
 
 ### Contents
 
-- `install.sh` — Main setup script for a fresh machine
-- `dotfiles/` — Configuration files for vim, zsh, and tmux
-- 
+- `install.sh` — Base/server setup script
+- `install-desktop.sh` — Desktop setup script (base setup + herdr, Claude Code, LazyVim, lazygit)
+- `dotfiles/` — Base configuration files for vim, zsh and tmux
+- `dotfiles/desktop/` — Desktop configs: `.zshrc`, LazyVim (`nvim/`) and herdr (`herdr/`)
+
 [![Thebetar's Stack Overflow Reputation](https://img.shields.io/stackexchange/stackoverflow/r/10104786?color=orange&label=reputation&logo=stackoverflow&style=for-the-badge)](https://stackoverflow.com/users/10104786 "Thebetar's Stack Overflow Reputation")
 
 ## Contact
@@ -80,11 +95,3 @@ This installs base dependencies (tmux, zsh, vim, curl, git), copies over dotfile
 [![rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org)
 
 [![Personal website](https://github-readme-stats.vercel.app/api/pin/?username=thebetar&repo=vonkprogramming)](https://github.com/thebetar/vonkprogramming)
-
-### Getting started
-
-To setup system you need the following things
-
-- Install Neovim if not already installed (https://github.com/neovim/neovim/wiki/Installing-Neovim)
-- Give permission to shellscript using `chmod u+x ./install.sh`
-- Run shell script `sudo ./install.sh` for server and `sudo ./install-desktop.sh` for desktop (sudo is needed to give binary permissions to run)

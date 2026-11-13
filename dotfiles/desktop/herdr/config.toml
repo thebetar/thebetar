@@ -1,0 +1,7 @@
+onboarding = false
+
+# Review changes in the focused pane's repo (e.g. edits made by an agent)
+[[keys.command]]
+key = "prefix+shift+d"
+type = "popup"
+command = "lazygit"
